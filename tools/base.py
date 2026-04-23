@@ -19,6 +19,9 @@ def exception_call(func):
         except JSONDecodeError as e:
             return f"Ошибка чтения json: {str(e)}"
 
+        except KeyboardInterrupt:
+            return "Завершение работы"
+
         except Exception as e:
             return f"Непредвиденная ошибка в {func.__name__}: {str(e)}"
     return wrapper
