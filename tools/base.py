@@ -1,5 +1,8 @@
 from functools import wraps
 from requests.exceptions import RequestException, Timeout
+from json import JSONDecodeError
+
+HEADERS = {'User-Agent': "AI_Agent-Matmod-Project"}
 
 def exception_call(func):
     @wraps(func)
@@ -12,6 +15,9 @@ def exception_call(func):
 
         except RequestException as e:
             return f"Ошибка API в {func.__name__}: {str(e)}"
+
+        except JSONDecodeError as e:
+            return f"Ошибка чтения json: {str(e)}"
 
         except Exception as e:
             return f"Непредвиденная ошибка в {func.__name__}: {str(e)}"
