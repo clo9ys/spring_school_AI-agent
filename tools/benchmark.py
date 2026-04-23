@@ -1,6 +1,6 @@
 import json
 from smolagents import tool
-from base import exception_call
+from .base import exception_call
 
 
 @tool

@@ -1,5 +1,5 @@
 from smolagents import tool
-from base import HEADERS, exception_call
+from .base import HEADERS, exception_call
 import requests
 
 
