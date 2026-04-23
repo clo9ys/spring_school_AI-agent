@@ -1,0 +1,16 @@
+[
+    {
+        "name": "FastAPI (Standard 2025)",
+        "stars_total": 75000,
+        "growth_rate_stars_per_month": 1200,
+        "health_score": 98,
+        "description": "Эталон современного веб-фреймворка"
+    },
+    {
+        "name": "Requests (Legacy Standard 2025)",
+        "stars_total": 52000,
+        "growth_rate_stars_per_month": 150,
+        "health_score": 85,
+        "description": "Эталон стабильной библиотеки с низким темпом изменений"
+    }
+]
